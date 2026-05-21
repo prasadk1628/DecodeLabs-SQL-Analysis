@@ -231,7 +231,8 @@ Products with higher average transaction values were successfully identified usi
 
 ### Revenue By Product Query
 
-![Revenue By Product](assets/revenue_by_product.png)
+![Revenue By Product]((assets/revenue_by_product.png)
+![Revenue By Product])
 
 ### Payment Method Analysis
 
