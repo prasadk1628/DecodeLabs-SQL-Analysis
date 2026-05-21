@@ -295,4 +295,4 @@ The project highlights how SQL can be used to support analytical decision-making
 Aspiring Data Analyst | Python · SQL · Pandas · Tableau
 
 * GitHub: https://github.com/prasadk1628
-* LinkedIn: https://www.linkedin.com/in/vara-prasad-k-4a6026230/
+* LinkedIn: https://www.linkedin.com/in/vara-prasad-kavali/
