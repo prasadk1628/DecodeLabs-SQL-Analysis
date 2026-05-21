@@ -224,21 +224,22 @@ Products with higher average transaction values were successfully identified usi
 
 # 📸 Screenshots
 
-### SQL Database Preview
+### SQL Database Preview :
 
 ![Database Preview](assets/database_preview.png)
 
+---
+### Revenue By Product Query :
 
-### Revenue By Product Query
+![Revenue By Product](assets/revenue_by_product.png)
 
-![Revenue By Product]((assets/revenue_by_product.png)
-![Revenue By Product])
+---
 
-### Payment Method Analysis
+### Payment Method Analysis :
 
 ![Payment Analysis](assets/payment_method_analysis.png)
-
-### Monthly Revenue Query
+---
+### Monthly Revenue Query :
 
 ![Monthly Revenue](assets/monthly_revenue_query.png)
 
